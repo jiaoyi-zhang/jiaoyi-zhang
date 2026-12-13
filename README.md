@@ -14,14 +14,19 @@ Before grad school, I spent seven years as an insurance consultant at Fubon Life
 | [Upworthy headline A/B tests](https://github.com/jiaoyi-zhang/upworthy-headline-ab-test) | Two-proportion z-tests on 22K+ real headline experiments, and which headline features win | BigQuery SQL |
 | [SEO case study](https://claude.ai/artifact/RBjbnDMrpRLE4RFCozKK75) | Search demand research and a 12-month content plan for an interior design firm, with month-one results | Search Console, Ahrefs |
 
-### Tools
+### Skills
 
-SQL (BigQuery) · Tableau · Python · Google Analytics (GA4) · Google Search Console · Ahrefs · Jira
+- **Data analysis:** SQL (BigQuery), Python, A/B testing (two-proportion z-tests), regression, classification, clustering, Random Forest
+- **Visualization:** Tableau
+- **Marketing analytics:** Google Analytics (GA4), Google Search Console, Ahrefs
+- **Project management:** Jira, Agile
 
-### Certifications
+### Certifications & courses
 
 - Google Analytics Certification (Google Skillshop, 2026)
 - Preparing for the PMP® exam (application approved by PMI, 2026)
+- Introduction to SQL Using Google BigQuery (LinkedIn Learning, 2026)
+- Apply Agile Practices to Manage Your Work (Atlassian, 2026)
 
 ### Find me
 
